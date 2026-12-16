@@ -1,0 +1,9 @@
+• settings.gradle.kts
+• build.gradle.kts
+• gradle.properties
+• app/build.gradle.kts
+• app/src/main/AndroidManifest.xml
+• app/src/main/java/com/example/cricketscore/Api.kt
+• app/src/main/java/com/example/cricketscore/ScoreService.kt
+• app/src/main/java/com/example/cricketscore/MainActivity.kt
+• .github/workflows/build.yml
